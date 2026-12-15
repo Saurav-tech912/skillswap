@@ -1,0 +1,14 @@
+{
+  "name": "skillswap-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SkillSwap – Peer Skill Exchange & Time-Credit Platform",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build": "npm --prefix frontend run build",
+    "test:engine": "node --test frontend/src/engine/__tests__/skillswapEngine.test.js",
+    "test:backend": "node --test backend/tests/api.test.js",
+    "test": "npm run test:engine && npm run test:backend"
+  }
+}
